@@ -1,1 +1,1 @@
-console.log(Math.abs(-20)); 
+console.log(fruits.length); 
